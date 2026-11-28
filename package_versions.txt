@@ -4,7 +4,7 @@ audit-libs                         4.2.1-1.fc44                                 
 authselect                         1.7.1-1.fc44                                       rpm   
 authselect-libs                    1.7.1-1.fc44                                       rpm   
 bash                               5.3.9-3.fc44                                       rpm   
-busybox                            1:1.37.0-7.fc44                                    rpm   
+busybox                            1:1.38.0-1.fc44                                    rpm   
 bzip2                              1.0.8-23.fc44                                      rpm   
 bzip2-libs                         1.0.8-23.fc44                                      rpm   
 ca-certificates                    2026.2.92_v9.0.319-2.fc44                          rpm   
